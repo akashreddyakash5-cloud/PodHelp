@@ -23,7 +23,11 @@ PodHelp is a multi-platform Chrome extension designed to help students understan
 
 ## Project Demonstration
 
-[Watch AI Summary Demo](AI%20SUMMARY%20.mp4)
+
+
+https://github.com/user-attachments/assets/cc6eadbe-777b-405a-afca-a30819bdde1e
+
+
 
 ![NPTEL Integration](NPTEL.png)
 
