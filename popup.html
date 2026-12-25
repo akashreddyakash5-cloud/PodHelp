@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PodHelp</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup-container">
+    <header class="popup-header">
+      <div class="brand">
+        <span class="dot" id="status-dot"></span>
+        <div>
+          <h1>PodHelp</h1>
+          <p class="subtitle">Live Podcast Terminology</p>
+        </div>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="enable-toggle" checked />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <section class="controls">
+      <div class="control-row">
+        <span>Listen Mode</span>
+        <select id="listen-mode">
+          <option value="captions">Video Captions (CC)</option>
+          <option value="mic">Microphone (manual)</option>
+        </select>
+      </div>
+
+      <div class="control-row">
+        <span>Auto-enable YouTube CC</span>
+        <input type="checkbox" id="auto-cc-toggle" checked />
+      </div>
+
+      <button id="toggle-panel-btn" class="primary-btn">Show / Hide Side Panel</button>
+      <button id="enable-site-btn" class="primary-btn">Enable on this video page</button>
+      <p id="site-status" class="site-status" role="status">For other video sites, click Enable, then play the video with English CC. Access is temporary.</p>
+      <button id="open-ask-ai-btn" class="ai-btn">✨ Ask PodHelp AI</button>
+    </section>
+
+    <section class="ai-settings">
+      <div class="ai-settings-title">AI Key (Free Google Gemini 3.5 Flash-Lite)</div>
+      <div class="lookup-row">
+        <input type="password" id="ai-api-key-input" placeholder="Paste Gemini API key..." />
+        <button id="save-ai-key-btn">Save</button>
+      </div>
+      <div id="ai-key-status" class="ai-key-status"></div>
+    </section>
+
+    <section class="quick-lookup">
+      <div class="lookup-row">
+        <input type="text" id="popup-search" placeholder="Quick lookup (e.g. arbitrage, RAG)..." />
+        <button id="popup-search-btn">Lookup</button>
+      </div>
+      <div id="popup-result" class="lookup-result hidden"></div>
+    </section>
+
+    <footer class="popup-footer">
+      <span id="dict-stats">Loading dictionary...</span>
+    </footer>
+  </div>
+
+  <script src="dictionary.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
